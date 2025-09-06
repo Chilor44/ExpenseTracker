@@ -1,0 +1,10 @@
+com\epicode\model\Category.class
+com\epicode\model\CategoryTree.class
+com\epicode\export\ExporterFactory.class
+com\epicode\export\JSONExporter.class
+com\epicode\model\Expense.class
+com\epicode\export\CSVExporter.class
+com\epicode\service\ExpenseIterator.class
+com\epicode\app\ExpenseApp.class
+com\epicode\export\Exporter.class
+com\epicode\service\ExpenseManager.class
